@@ -1,0 +1,29 @@
+{
+  "name": "htmlion",
+  "main": "./lib/main",
+  "version": "0.1.0",
+  "description": "Live HTML viewer for Pulsar: see self-contained pages (reports, dashboards, prototypes) in a tab with their scripts running, reloading on save. Part of the Ion family, also works in Ion Code.",
+  "keywords": [
+    "html",
+    "viewer",
+    "preview",
+    "live",
+    "ion"
+  ],
+  "repository": "https://github.com/IDarkion/htmlion",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.100.0 <2.0.0"
+  },
+  "deserializers": {
+    "HtmlionView": "deserializarVista"
+  },
+  "configSchema": {
+    "openByDefault": {
+      "title": "Open HTML files in the viewer by default",
+      "type": "boolean",
+      "default": false,
+      "description": "Open .html files straight in the viewer instead of the text editor."
+    }
+  }
+}
