@@ -1,10 +1,10 @@
-# HTMLion
+# html-ion
 
 A live HTML viewer for [Pulsar](https://pulsar-edit.dev). It shows self-contained `.html` pages (reports, dashboards, prototypes, single-file wikis) in a tab, with their scripts running, and reloads them every time you save.
 
 Pages run isolated from Pulsar: their own session and no Node access, so a page's scripts can't reach your editor or run programs.
 
-![HTMLion previewing a dashboard next to its code in Pulsar](https://raw.githubusercontent.com/IDarkion/html-ion/main/docs/screenshot.png)
+![html-ion previewing a dashboard next to its code in Pulsar](https://raw.githubusercontent.com/IDarkion/html-ion/main/docs/screenshot.png)
 
 Part of the Ion family, and it also works in [Ion Code](https://github.com/IDarkion/ion-code).
 
@@ -42,8 +42,8 @@ ppm install html-ion
 
 ## Related
 
-- [PDFion](https://github.com/IDarkion/pdf-ion): lightweight PDF viewer.
-- [Ion Code](https://github.com/IDarkion/ion-code): a portable editor based on Pulsar that bundles these viewers.
+- [pdf-ion](https://github.com/IDarkion/pdf-ion): lightweight PDF viewer.
+- [Ion Code](https://github.com/IDarkion/ion-code): a portable editor based on Pulsar; its Nightly edition bundles these viewers.
 
 ## License
 

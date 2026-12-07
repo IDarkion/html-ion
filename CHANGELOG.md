@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- README fixes: the display name is now the package name (pdf-ion, html-ion), and the Related section says only Ion Code Nightly bundles these viewers.
+
 ## 0.1.1
 
 - Package renamed from `htmlion` to `html-ion` (the Ion family names: pdf-ion, html-ion). If you installed `htmlion`, uninstall it and install `html-ion`.
