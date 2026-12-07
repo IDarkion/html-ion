@@ -1,7 +1,7 @@
 {
   "name": "html-ion",
   "main": "./lib/main",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Live HTML viewer for Pulsar: see self-contained pages (reports, dashboards, prototypes) in a tab with their scripts running, reloading on save. Part of the Ion family, also works in Ion Code.",
   "keywords": [
     "html",
