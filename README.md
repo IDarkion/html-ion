@@ -4,13 +4,13 @@ A live HTML viewer for [Pulsar](https://pulsar-edit.dev). It shows self-containe
 
 Pages run isolated from Pulsar: their own session and no Node access, so a page's scripts can't reach your editor or run programs.
 
-![HTMLion previewing a dashboard next to its code in Pulsar](https://raw.githubusercontent.com/IDarkion/htmlion/main/docs/screenshot.png)
+![HTMLion previewing a dashboard next to its code in Pulsar](https://raw.githubusercontent.com/IDarkion/html-ion/main/docs/screenshot.png)
 
 Part of the Ion family, and it also works in [Ion Code](https://github.com/IDarkion/ion-code).
 
 ## Features
 
-- **HTML Preview** from the editor (right-click, or the `htmlion:preview` command): opens the page to the right of your code.
+- **HTML Preview** from the editor (right-click, or the `html-ion:preview` command): opens the page to the right of your code.
 - **View HTML** from the tree view: opens the page in its own tab.
 - Reloads by itself when the file is saved.
 - Bar: **View Code**, **Open in Browser**, **Show in Folder**, **DevTools** and **Reload**.
@@ -20,19 +20,19 @@ Part of the Ion family, and it also works in [Ion Code](https://github.com/IDark
 
 ## Install
 
-In Pulsar: **Settings → Install**, search for `htmlion`. Or from a terminal:
+In Pulsar: **Settings → Install**, search for `html-ion`. Or from a terminal:
 
 ```
-ppm install htmlion
+ppm install html-ion
 ```
 
 ## Commands
 
 | Command | Where |
 |---|---|
-| `htmlion:preview` | HTML editor (right-click → HTML Preview) |
-| `htmlion:view` | Tree view (right-click on a `.html` → View HTML) |
-| `htmlion:open-in-browser` | Tree view (right-click on a `.html`) |
+| `html-ion:preview` | HTML editor (right-click → HTML Preview) |
+| `html-ion:view` | Tree view (right-click on a `.html` → View HTML) |
+| `html-ion:open-in-browser` | Tree view (right-click on a `.html`) |
 
 ## Settings
 
@@ -42,7 +42,7 @@ ppm install htmlion
 
 ## Related
 
-- [PDFion](https://github.com/IDarkion/pdfion): lightweight PDF viewer.
+- [PDFion](https://github.com/IDarkion/pdf-ion): lightweight PDF viewer.
 - [Ion Code](https://github.com/IDarkion/ion-code): a portable editor based on Pulsar that bundles these viewers.
 
 ## License

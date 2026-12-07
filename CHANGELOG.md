@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Package renamed from `htmlion` to `html-ion` (the Ion family names: pdf-ion, html-ion). If you installed `htmlion`, uninstall it and install `html-ion`.
+- Commands are now `html-ion:preview`, `html-ion:view` and `html-ion:open-in-browser`; the setting is now `html-ion.openByDefault` (turn it on again if you had it on).
+
 ## 0.1.0
 
 - First release: shows self-contained `.html` pages in an isolated tab with their scripts running, reloading on save.
